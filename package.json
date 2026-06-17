@@ -1,0 +1,10 @@
+{
+  "name": "finance-tools-hub",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Free online financial calculators — EMI, SIP, FD, GST, Age and more.",
+  "scripts": {
+    "start": "npx --yes serve . -l 3000",
+    "preview": "npm run start"
+  }
+}
